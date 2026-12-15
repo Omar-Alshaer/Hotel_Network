@@ -1,0 +1,2 @@
+set pcname Restaurant
+ip 192.168.40.10/26 192.168.40.1
